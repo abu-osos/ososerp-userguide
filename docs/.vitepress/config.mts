@@ -1,14 +1,17 @@
 import { defineConfig } from 'vitepress';
 
+const base = process.env.GITHUB_PAGES === 'true' ? '/ososerp-userguide/' : '/';
+
 export default defineConfig({
   title: 'OSOS ERP User Guide',
   description:
     'How to sign in, use the OSOS ERP 3.0 workspace, and work in People, Corporate, and Platform modules.',
   lang: 'en-US',
+  base,
   cleanUrls: true,
   lastUpdated: false,
   head: [
-    ['link', { rel: 'icon', href: '/favicon.ico' }],
+    ['link', { rel: 'icon', href: `${base}favicon.ico` }],
     ['meta', { name: 'theme-color', content: '#003366' }],
   ],
   themeConfig: {

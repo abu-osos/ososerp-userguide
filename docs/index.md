@@ -35,6 +35,10 @@ features:
     link: /modules/platform/overview
 ---
 
+<script setup>
+import { withBase } from 'vitepress'
+</script>
+
 ## What this guide covers
 
 This guide explains the **OSOS ERP 3.0 core shell**, the **People** modules, the **Corporate** modules, and the **Platform** modules.
@@ -42,31 +46,31 @@ This guide explains the **OSOS ERP 3.0 core shell**, the **People** modules, the
 Corporate pages cover General Ledger, Expense Management, Event Management System, Procurement Management, Project Management, Resource Planning, Fleet Management, Travel Management, Document Management System, Contract Management, CRM, Service Desk Management, Succession Planning, and Sourcing Management. Platform pages cover Configuration, Enterprise Data Management, Dashboard, and the extra Administration modules: Email, Accounts Payable, Accounts Receivable, Inventory Management, Tax Management, Order Fulfillment, Budget Control, Treasury, Fixed Asset, Landed Cost Management, Asset Management, and Cash Management.
 
 <div class="guide-cards">
-  <a class="guide-card" href="/guide/getting-started">
+  <a class="guide-card" :href="withBase('/guide/getting-started')">
     <strong>Getting started</strong>
     <span>The path from opening OSOS ERP to the home page.</span>
   </a>
-  <a class="guide-card" href="/guide/header">
+  <a class="guide-card" :href="withBase('/guide/header')">
     <strong>Header</strong>
     <span>Menu, Home, company, language, tasks, theme, notifications, and profile.</span>
   </a>
-  <a class="guide-card" href="/modules/people/overview">
+  <a class="guide-card" :href="withBase('/modules/people/overview')">
     <strong>People</strong>
     <span>Open workforce and talent modules, from employee records to appraisal.</span>
   </a>
-  <a class="guide-card" href="/modules/platform/overview">
+  <a class="guide-card" :href="withBase('/modules/platform/overview')">
     <strong>Platform</strong>
     <span>Open Configuration, Enterprise Data Management, Dashboard, and extra Administration modules.</span>
   </a>
-  <a class="guide-card" href="/modules/configuration/users-roles">
+  <a class="guide-card" :href="withBase('/modules/configuration/users-roles')">
     <strong>Users and roles</strong>
     <span>Add users, create roles, and grant module access.</span>
   </a>
-  <a class="guide-card" href="/modules/edm/enterprise-structure">
+  <a class="guide-card" :href="withBase('/modules/edm/enterprise-structure')">
     <strong>Companies</strong>
     <span>Maintain companies, departments, and enterprise structure.</span>
   </a>
-  <a class="guide-card" href="/guide/help-support">
+  <a class="guide-card" :href="withBase('/guide/help-support')">
     <strong>Help and support</strong>
     <span>Use Need help? for workplace IT or OSOS Product Support.</span>
   </a>

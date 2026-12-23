@@ -20,6 +20,12 @@ npm run docs:preview
 
 The static site is written to `docs/.vitepress/dist`.
 
+## GitHub Pages
+
+Pushes to `main` build the guide and publish it to [https://abu-osos.github.io/ososerp-userguide/](https://abu-osos.github.io/ososerp-userguide/).
+
+The GitHub Actions workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). In the repository Pages settings, the source is GitHub Actions.
+
 ## Continue unfinished guide work
 
 Progress is stored in [`guide-state.json`](guide-state.json): product commit IDs, finished modules, and the next page to write.

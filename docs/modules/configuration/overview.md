@@ -24,9 +24,9 @@ Live **Company** master data is in [Enterprise Data Management](/modules/edm/ent
 ## Typical admin path
 
 <ol class="step-list">
-  <li>Review <a href="/modules/configuration/tenant-subscription">Tenant Configuration</a> and the license.</li>
-  <li>Create <a href="/modules/edm/enterprise-structure">companies</a> if you need more than the first-time default company.</li>
-  <li>Add <a href="/modules/configuration/users-roles">users and roles</a>.</li>
+  <li>Review <a href="tenant-subscription">Tenant Configuration</a> and the license.</li>
+  <li>Create <a href="../../edm/enterprise-structure">companies</a> if you need more than the first-time default company.</li>
+  <li>Add <a href="users-roles">users and roles</a>.</li>
   <li>Set calendars, system settings, and workflows as the tenant needs them.</li>
 </ol>
 
