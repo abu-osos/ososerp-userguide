@@ -1,0 +1,341 @@
+{
+  "updatedAt": "2026-12-23T16:57:00+05:30",
+  "sources": {
+    "ososerp-web": {
+      "path": "../ososerp-web",
+      "branch": "version/0.14.0",
+      "commit": "d357b725e254c770fb051c8f2febc7bda2b9703e"
+    },
+    "ososerp": {
+      "path": "../ososerp",
+      "branch": "version/0.14.0",
+      "commit": "17122ad7d9f027f69da387bd2bbb6e52a460f2ac"
+    }
+  },
+  "next": null,
+  "modules": [
+    {
+      "id": "core-shell",
+      "status": "done",
+      "notes": "Existing VitePress shell guide.",
+      "pages": [
+        "docs/index.md",
+        "docs/guide/getting-started.md",
+        "docs/guide/sign-in.md",
+        "docs/guide/first-time-setup.md",
+        "docs/guide/home.md",
+        "docs/guide/header.md",
+        "docs/guide/full-menu.md",
+        "docs/guide/bookmarks-recents.md",
+        "docs/guide/switch-company.md",
+        "docs/guide/language-theme.md",
+        "docs/guide/notifications.md",
+        "docs/guide/pending-tasks.md",
+        "docs/guide/my-account.md",
+        "docs/guide/help-support.md",
+        "docs/guide/sign-out.md",
+        "docs/guide/common-messages.md"
+      ]
+    },
+    {
+      "id": "platform",
+      "status": "done",
+      "notes": "Platform overview and site chrome. Extra Administration modules, including Email through Cash Management, are documented.",
+      "pages": [
+        "docs/modules/platform/overview.md"
+      ]
+    },
+    {
+      "id": "configuration",
+      "status": "done",
+      "notes": "Configuration day-to-day pages, including flag-gated Template Builder and Formula Builder.",
+      "pages": [
+        "docs/modules/configuration/overview.md",
+        "docs/modules/configuration/tenant-subscription.md",
+        "docs/modules/configuration/users-roles.md",
+        "docs/modules/configuration/company-setup.md",
+        "docs/modules/configuration/system-settings.md",
+        "docs/modules/configuration/emails-notifications.md",
+        "docs/modules/configuration/customizations.md",
+        "docs/modules/configuration/workflows.md",
+        "docs/modules/configuration/logs.md",
+        "docs/modules/configuration/dashboard-configuration.md"
+      ]
+    },
+    {
+      "id": "edm",
+      "status": "done",
+      "notes": "Enterprise Data Management day-to-day pages, including masters hidden while edmNewMenus is off.",
+      "pages": [
+        "docs/modules/edm/overview.md",
+        "docs/modules/edm/working-with-masters.md",
+        "docs/modules/edm/reference-and-masters.md",
+        "docs/modules/edm/enterprise-structure.md",
+        "docs/modules/edm/address-and-finance.md"
+      ]
+    },
+    {
+      "id": "dashboard",
+      "status": "done",
+      "notes": "Top-level Dashboard menu vs Dashboard Configuration.",
+      "pages": [
+        "docs/modules/dashboard/overview.md"
+      ]
+    },
+    {
+      "id": "people",
+      "status": "done",
+      "notes": "People Workforce and Talent day-to-day pages. Notes menus with no screen, templateBuilder off, and recruitment dynamic candidate flags.",
+      "pages": [
+        "docs/modules/people/overview.md",
+        "docs/modules/people/employee-management.md",
+        "docs/modules/people/attendance.md",
+        "docs/modules/people/leave.md",
+        "docs/modules/people/payroll.md",
+        "docs/modules/people/compensation-benefits.md",
+        "docs/modules/people/loans.md",
+        "docs/modules/people/self-service.md",
+        "docs/modules/people/recruitment.md",
+        "docs/modules/people/learning-development.md",
+        "docs/modules/people/appraisal.md",
+        "docs/modules/people/competency.md"
+      ]
+    },
+    {
+      "id": "corporate",
+      "status": "done",
+      "notes": "Corporate domain overview. All Corporate module interiors are written.",
+      "pages": [
+        "docs/modules/corporate/overview.md"
+      ]
+    },
+    {
+      "id": "crm",
+      "status": "done",
+      "notes": "CRM day-to-day pages. Hidden menus, External Inquiry List and Manage Roles route mismatches, and 29+ reports as a table.",
+      "pages": [
+        "docs/modules/crm/overview.md",
+        "docs/modules/crm/pipeline.md",
+        "docs/modules/crm/activities.md",
+        "docs/modules/crm/masters-admin.md",
+        "docs/modules/crm/reports.md"
+      ]
+    },
+    {
+      "id": "flt",
+      "status": "done",
+      "notes": "Fleet day-to-day pages. Hidden workflow menus, Accessible Features gates, seeded Break System vs Brake System, and menus with no screen.",
+      "pages": [
+        "docs/modules/fleet-management/overview.md",
+        "docs/modules/fleet-management/vehicles.md",
+        "docs/modules/fleet-management/operations.md",
+        "docs/modules/fleet-management/masters.md",
+        "docs/modules/fleet-management/reports.md"
+      ]
+    },
+    {
+      "id": "ems",
+      "status": "done",
+      "notes": "Event Management day-to-day pages. Department Inactive; 21 seeded menus have no screen in this version.",
+      "pages": [
+        "docs/modules/event-management/overview.md",
+        "docs/modules/event-management/events.md",
+        "docs/modules/event-management/masters.md",
+        "docs/modules/event-management/resources-admin.md"
+      ]
+    },
+    {
+      "id": "pmo",
+      "status": "done",
+      "notes": "Project Management day-to-day pages. enableDynamicProjectDetails on, but users still see the standard project form. Hidden Manage Risk, Manage Change Request, and Dashboard Preview.",
+      "pages": [
+        "docs/modules/project-management/overview.md",
+        "docs/modules/project-management/projects.md",
+        "docs/modules/project-management/setup.md",
+        "docs/modules/project-management/admin.md"
+      ]
+    },
+    {
+      "id": "sms",
+      "status": "done",
+      "notes": "Sourcing Management day-to-day pages. Routes use /srm. Six menus have no screen; Award and KYC actions stay disabled.",
+      "pages": [
+        "docs/modules/sourcing-management/overview.md",
+        "docs/modules/sourcing-management/transactions.md",
+        "docs/modules/sourcing-management/masters-admin.md"
+      ]
+    },
+    {
+      "id": "dms",
+      "status": "done",
+      "notes": "DMS day-to-day pages. enableDynamicDmsProperties off. Home, Inbox, Archive, Retention have no screen. Approvals and some Settings children Inactive.",
+      "pages": [
+        "docs/modules/document-management/overview.md",
+        "docs/modules/document-management/workspace.md",
+        "docs/modules/document-management/admin.md"
+      ]
+    },
+    {
+      "id": "cms",
+      "status": "done",
+      "notes": "Contract Management overview. Hidden Contracts V2 and history actions. Approvals Contracts has no screen.",
+      "pages": [
+        "docs/modules/contract-management/overview.md"
+      ]
+    },
+    {
+      "id": "sdm",
+      "status": "done",
+      "notes": "Service Desk day-to-day pages. Core Masters hidden. Most Masters menus have no screen in this version.",
+      "pages": [
+        "docs/modules/service-desk/overview.md",
+        "docs/modules/service-desk/requests.md",
+        "docs/modules/service-desk/admin-masters.md"
+      ]
+    },
+    {
+      "id": "rms",
+      "status": "done",
+      "notes": "Resource Planning overview. Hidden Resource Schedule. Seven active menus have no screen. resourcePlanAllViews affects PMO Resource Plan.",
+      "pages": [
+        "docs/modules/resource-planning/overview.md"
+      ]
+    },
+    {
+      "id": "trm",
+      "status": "done",
+      "notes": "Travel Management overview. Insight Hub and Mileage Rates have no screen. /trm redirects to Travel Types.",
+      "pages": [
+        "docs/modules/travel-management/overview.md"
+      ]
+    },
+    {
+      "id": "gld",
+      "status": "done",
+      "notes": "General Ledger overview. Chart of Account is the working screen. Chart of Account Configuration, Journal Voucher, and the General Ledger report have no screen. Chart of Account depends on Financial Template while edmNewMenus is off.",
+      "pages": [
+        "docs/modules/general-ledger/overview.md"
+      ]
+    },
+    {
+      "id": "exp",
+      "status": "done",
+      "notes": "Expense Management overview. Dashboard has no screen. dashboard flag is off. /exp redirects to Expense Policies.",
+      "pages": [
+        "docs/modules/expense-management/overview.md"
+      ]
+    },
+    {
+      "id": "prm",
+      "status": "done",
+      "notes": "Procurement overview. Routes use /procurement. Terms and both Review menus have no screen. Purchase Order form saves header fields only.",
+      "pages": [
+        "docs/modules/procurement/overview.md"
+      ]
+    },
+    {
+      "id": "sup",
+      "status": "done",
+      "notes": "Succession Planning overview. Dashboard Preview has no screen. /sup redirects to Critical Position.",
+      "pages": [
+        "docs/modules/succession-planning/overview.md"
+      ]
+    },
+    {
+      "id": "email",
+      "status": "done",
+      "notes": "Email overview. Full menu places Email under Platform → Administration. All seven seeded menus have no screen; app.routes.ts has no Email load.",
+      "pages": [
+        "docs/modules/email/overview.md"
+      ]
+    },
+    {
+      "id": "apy",
+      "status": "done",
+      "notes": "Accounts Payable overview. Payment Voucher has day-to-day steps. Invoice Supplier and Debit Note have no screen. Payment Voucher saves header fields only; edit, delete, and document tracing are incomplete.",
+      "pages": [
+        "docs/modules/accounts-payable/overview.md"
+      ]
+    },
+    {
+      "id": "arv",
+      "status": "done",
+      "notes": "Accounts Receivable overview. Receipt Voucher, Credit note, and Customer Invoice have no screen. Route children are empty.",
+      "pages": [
+        "docs/modules/accounts-receivable/overview.md"
+      ]
+    },
+    {
+      "id": "ivm",
+      "status": "done",
+      "notes": "Inventory Management overview. All four active menus have no screen. Review menu English translations are missing.",
+      "pages": [
+        "docs/modules/inventory-management/overview.md"
+      ]
+    },
+    {
+      "id": "tax",
+      "status": "done",
+      "notes": "Tax Management overview. /tax/setup routes have no screen. Day-to-day uses hidden EDM tax routes. Tax Setup stays blocked while edmNewMenus is off.",
+      "pages": [
+        "docs/modules/tax-management/overview.md"
+      ]
+    },
+    {
+      "id": "ofl",
+      "status": "done",
+      "notes": "Order Fulfillment overview. Quotation and Sales Order have no screen. Route children are empty.",
+      "pages": [
+        "docs/modules/order-fulfillment/overview.md"
+      ]
+    },
+    {
+      "id": "bgt",
+      "status": "done",
+      "notes": "Budget Control overview. Budget Ledger has no screen. Route children are empty.",
+      "pages": [
+        "docs/modules/budget-control/overview.md"
+      ]
+    },
+    {
+      "id": "trs",
+      "status": "done",
+      "notes": "Treasury overview. Cheque Register has no screen. Payment Voucher Cheque Number still shows no cheques.",
+      "pages": [
+        "docs/modules/treasury/overview.md"
+      ]
+    },
+    {
+      "id": "fat",
+      "status": "done",
+      "notes": "Fixed Asset overview. Asset Finance Category has no screen. app.routes.ts has no /fixed-asset load. Hidden EDM Asset Finance Category also has no screen.",
+      "pages": [
+        "docs/modules/fixed-asset/overview.md"
+      ]
+    },
+    {
+      "id": "lcm",
+      "status": "done",
+      "notes": "Landed Cost Management overview. LCM Setup and Landed Costs have no screen. app.routes.ts has no /landed-cost-management load.",
+      "pages": [
+        "docs/modules/landed-cost/overview.md"
+      ]
+    },
+    {
+      "id": "ast",
+      "status": "done",
+      "notes": "Asset Management overview. Seed has no child menus. Empty group is dropped from Menu. /asset-management loads and opens no screen.",
+      "pages": [
+        "docs/modules/asset-management/overview.md"
+      ]
+    },
+    {
+      "id": "csm",
+      "status": "done",
+      "notes": "Cash Management overview. Seed has no child menus. Empty group is dropped from Menu. /cash-management loads and opens no screen.",
+      "pages": [
+        "docs/modules/cash-management/overview.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ososerp-userguide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OSOS ERP 3.0 user guide for the core shell, People, Corporate, and Platform modules",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
